@@ -1,6 +1,6 @@
 Selamat Datang Pada Repositori FrameworkAppWeb
 
-Repo ini berisikan materi belajar menggunakan Framework Codeniter v4.X, adapun materi yang akan kita bahas antaralain :
+Repo ini berisikan materi belajar menggunakan Framework Codeniter v4.x.x , adapun materi yang akan kita bahas antaralain :
 1. Pengenalan Framework 
 2. Instalasi CodeIntiter
 3. Arsitektur Aplikasi
@@ -11,6 +11,9 @@ Repo ini berisikan materi belajar menggunakan Framework Codeniter v4.X, adapun m
 8. Libraries
 9. Penanganan Error
 10. Mengupload File
+11. Mengirim Email
+12. Validasi Form
+13.
 
 
 
