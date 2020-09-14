@@ -14,6 +14,7 @@ Repo ini berisikan materi belajar menggunakan Framework Codeniter v4.x.x , adapu
 11. Mengirim Email
 12. Validasi Form
 13. Manajemen Sesi
+14. Flashdata
 
 
 
