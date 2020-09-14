@@ -1,1 +1,0 @@
-Selamat belajar dan semoga sukses !!!
