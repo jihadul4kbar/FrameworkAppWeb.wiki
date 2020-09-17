@@ -26,7 +26,7 @@ Kami menjaga keamanan dengan serius, dengan perlindungan bawaan terhadap seranga
 #### Konfigurasi yang mudah 
 Sebagian besar konfigurasi CodeIgniter dilakukan dengan konvensi, misalnya meletakkan model dalam folder "model". Masih ada sejumlah opsi konfigurasi yang tersedia, melalui skrip di folder "config".
 
-### Fitur CodeIgniter
+## Fitur CodeIgniter
 Beberapa fitur penting CodeIgniter antara lain : 
 - Sistem Berbasis Model-View-Controller
 - Sangat Ringan
