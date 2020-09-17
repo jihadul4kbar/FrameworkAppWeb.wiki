@@ -3,8 +3,8 @@ Selamat Datang Pada Repositori FrameworkAppWeb
 Repo ini berisikan materi belajar menggunakan Framework Codeniter v4.x.x , adapun materi yang akan kita bahas antaralain :
 
 [1. Pengenalan Framework CodeIgniter](https://github.com/jihadul4kbar/FrameworkAppWeb/wiki/Pengengalan-Fremework-CodeIngiter)
+[2. Instalasi CodeIntiter](https://github.com/jihadul4kbar/FrameworkAppWeb/wiki/Instalasi-CodeIntiter)
 
-2. Instalasi CodeIntiter
 3. Arsitektur Aplikasi
 4. Pola pengembangan Model-View-Controller(MVC)
 5. Konsep dasar
