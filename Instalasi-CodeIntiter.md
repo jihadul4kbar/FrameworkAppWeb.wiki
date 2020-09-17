@@ -1,4 +1,4 @@
-CodeIgniter4 dapat diinstal dalam beberapa cara berbeda: secara manual, menggunakan [Composer](https://getcomposer.org/), atau menggunakan [Git](https://git-scm.com/). Mana yang tepat untuk Anda?
+CodeIgniter4 dapat diinstal dalam beberapa cara yeng berbeda yakni Secara manual, menggunakan [Composer](https://getcomposer.org/), atau menggunakan [Git](https://git-scm.com/). Mana yang tepat untuk Anda?
 
 Jika Anda ingin menginstal "Download & Jalankan" sederhana Seperti CodeIgniter3 yang sudah dikenal.
 
