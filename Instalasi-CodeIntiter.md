@@ -10,3 +10,11 @@ Repositori framework CodeIgniter 4 menyimpan versi framework yang dirilis. Ini d
 Kembangkan aplikasi Anda di dalam folder `app`, dan folder `public` akan menjadi root dokumen publik Anda. Jangan ubah apa pun di dalam folder `system`!
 
 Catatan: Ini adalah teknik instalasi yang paling mirip dengan yang dijelaskan untuk CodeIgniter 3.
+
+## Instalasi dengan  Composer 
+
+Komposer dapat digunakan dalam beberapa cara untuk menginstal CodeIgniter4 di sistem Anda.
+
+Dua teknik pertama menjelaskan pembuatan proyek kerangka menggunakan CodeIgniter4, yang akan Anda gunakan sebagai basis untuk aplikasi web baru. Teknik ketiga yang dijelaskan di bawah memungkinkan Anda menambahkan CodeIgniter4 ke aplikasi web yang ada,
+
+Catatan: jika Anda menggunakan repositori Git untuk menyimpan kode Anda, atau untuk berkolaborasi dengan orang lain, folder vendor biasanya akan "diabaikan git". Dalam kasus seperti itu, Anda perlu melakukan pembaruan komposer saat Anda menggandakan repositori ke sistem baru.
