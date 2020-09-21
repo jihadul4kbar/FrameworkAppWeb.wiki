@@ -30,7 +30,9 @@ Tahapannya adalah :
 - `php -r "if (hash_file('sha384', 'composer-setup.php') === '795f976fe0ebd8b75f26a6dd68f78fd3453ce79f32ecb33e7fd087d39bfeb978342fb73ac986cd4f54edd0dc902601dc') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;"`
 - `php composer-setup.php`
 - `php -r "unlink('composer-setup.php');"`
+2. Coba cek versi composer yang terinstal dengan perintah composer -V
 
-Dua teknik pertama menjelaskan pembuatan proyek kerangka menggunakan CodeIgniter4, yang akan Anda gunakan sebagai basis untuk aplikasi web baru. Teknik ketiga yang dijelaskan di bawah memungkinkan Anda menambahkan CodeIgniter4 ke aplikasi web yang ada,
-
-Catatan: jika Anda menggunakan repositori Git untuk menyimpan kode Anda, atau untuk berkolaborasi dengan orang lain, folder vendor biasanya akan "diabaikan git". Dalam kasus seperti itu, Anda perlu melakukan pembaruan komposer saat Anda menggandakan repositori ke sistem baru.
+Setelah terinstal composer tahapan selanjutnya adalah instalasi CodeIgniter dengan langkah sebagai berikut :
+Jalankan CMD / Terminal dan ketik perintah berikut : 
+`composer create-project codeigniter4/appstarter <b>nama_folder_proyek<b>`
+nama_folder_proyek bisa diganti sesuai dengan nama folder yang inginkan.
