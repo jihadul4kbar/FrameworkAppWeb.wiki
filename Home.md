@@ -6,7 +6,8 @@ Repo ini berisikan materi belajar menggunakan Framework Codeniter v4.x.x , adapu
 
 [2. Instalasi CodeIntiter](https://github.com/jihadul4kbar/FrameworkAppWeb/wiki/Instalasi-CodeIntiter)
 
-3. Arsitektur Aplikasi
+[3. Arsitektur Aplikasi](https://github.com/jihadul4kbar/FrameworkAppWeb/wiki/Arsitektur-Aplikasi)
+
 4. Pola pengembangan Model-View-Controller(MVC)
 5. Konsep dasar
 6. Konfigurasi
