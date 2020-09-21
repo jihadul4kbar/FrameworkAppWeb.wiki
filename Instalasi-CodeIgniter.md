@@ -13,7 +13,23 @@ Catatan: Ini adalah teknik instalasi yang paling mirip dengan yang dijelaskan un
 
 ## Instalasi dengan  Composer 
 
-Komposer dapat digunakan dalam beberapa cara untuk menginstal CodeIgniter4 di sistem Anda.
+Untuk menginstal CodeIngiter menggunakan Composer terlebih dahulu anda harus menginstal composer pada sistem oprasi yang anda gunakan.
+
+### Instalasi Composer pada Sistem Oprasi Windows 
+
+Tahapannya Adalah :
+1. Download composer pada website resminya dengan link berikut [https://getcomposer.org/download/](https://getcomposer.org/download/)
+2. Jalankan Composer-Setup.exe - dan ikuti instruksi instalasinya hingga selesai.
+3. Buka CMD pada windows dan ketik perintah composer -V untuk melihat versi composer yang terinstall
+
+### Instalasi Composer pada Sistem Oprasi Linux
+
+Tahapannya adalah :
+1. Buka terminal dan ketik perintah berikut 
+- `php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"`
+- `php -r "if (hash_file('sha384', 'composer-setup.php') === '795f976fe0ebd8b75f26a6dd68f78fd3453ce79f32ecb33e7fd087d39bfeb978342fb73ac986cd4f54edd0dc902601dc') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;"`
+- `php composer-setup.php`
+- `php -r "unlink('composer-setup.php');"`
 
 Dua teknik pertama menjelaskan pembuatan proyek kerangka menggunakan CodeIgniter4, yang akan Anda gunakan sebagai basis untuk aplikasi web baru. Teknik ketiga yang dijelaskan di bawah memungkinkan Anda menambahkan CodeIgniter4 ke aplikasi web yang ada,
 
